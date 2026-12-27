@@ -1,0 +1,14 @@
+[build]
+  publish = "."
+[[redirects]]
+  from = "/index.gsap.html"
+  to = "/"
+  status = 301
+  force = true
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "SAMEORIGIN"
